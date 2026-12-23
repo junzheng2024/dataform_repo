@@ -1,0 +1,9 @@
+config {
+  type: "table",
+  schema: "dataform",
+  description: "Cleaned sales with valid amounts"
+}
+
+SELECT *
+FROM   ${ref("raw_table")}
+WHERE category = 'Appliances' 

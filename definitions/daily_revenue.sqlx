@@ -1,0 +1,12 @@
+config {
+  type: "table",
+  schema: "dataform"
+}
+
+SELECT
+  order_date,
+  SUM(quantity * unit_price) AS total_revenue
+FROM
+  ${ref("clean_sales")}
+GROUP BY
+  order_date

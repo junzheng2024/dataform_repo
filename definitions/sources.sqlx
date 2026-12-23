@@ -1,0 +1,7 @@
+config {
+  type: "declaration",
+  database: "project-3b82dce8-ae62-4207-ae8",
+  schema: "dataform",
+  name: "raw_table",
+  description: "Raw sales data ingested into BigQuery"
+}

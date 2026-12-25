@@ -1,0 +1,7 @@
+config {
+    type: "assertion"
+}
+
+SELECT * 
+FROM ${ref("clean_sales")}
+WHERE order_id IS NULL

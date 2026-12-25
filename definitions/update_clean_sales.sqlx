@@ -1,0 +1,8 @@
+config {
+    type: "operations",
+    schema:  "dataform"
+}
+
+UPDATE ${ref("clean_sales")}
+SET quantity = 99
+WHERE order_id = 'ORD0425'

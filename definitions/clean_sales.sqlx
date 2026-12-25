@@ -1,6 +1,11 @@
 config {
   type: "table",
   schema: "dataform",
+  assertions: {
+    uniqueKey: ["order_id"],
+    nonNull: ["order_id"],
+    rowConditions: ["order_id LIKE 'ORD%'"]
+  },
   description: "Cleaned sales with valid amounts"
 }
 

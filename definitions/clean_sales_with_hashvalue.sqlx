@@ -1,0 +1,8 @@
+config {
+    type: "view",
+    schema: "dataform"
+}
+
+SELECT t.* ,
+${scd2.generateHash("t")} AS record_hash
+FROM ${ref("clean_sales")} t
